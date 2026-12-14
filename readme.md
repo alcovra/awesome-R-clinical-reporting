@@ -42,7 +42,7 @@ Improving the quality, accuracy, and reproducibility of clinical study reporting
 
 ## Generate TLG
 
-### Tables 
+### Tables
 
 - 📦 [{falcon} standardized table creation functions](https://pharmaverse.github.io/falcon/)
 - 📦 [{gtsummary} create publication-ready analytical and summary tables](https://www.danieldsjoberg.com/gtsummary/)
@@ -53,35 +53,36 @@ Improving the quality, accuracy, and reproducibility of clinical study reporting
 
 ### Listings
 - 📦 [{tidytlg} generate TLGs with `tidyverse` tools](https://github.com/pharmaverse/tidytlg)
-  
+
 ### Graphs
 - 📦 [{ggplot2} standardized plotting with grammar of graphics](https://github.com/tidyverse/ggplot2)
 - 📦 [{ggsurvfit} `ggplot2` x survival analysis](https://github.com/pharmaverse/ggsurvfit)
 
 ## Reporting in R Logistics
 
-### Learning 
+### Learning
 
-- 📹 [Posit Pharma Meetup: R for Clinical Study Reports & Submission with Yilong Zhang](<https://www.youtube.com/watch?v=RBVqKi3FV30>)  
+- 📹 [Posit Pharma Meetup: R for Clinical Study Reports & Submission with Yilong Zhang](<https://www.youtube.com/watch?v=RBVqKi3FV30>)
 - 📖 [R for Clinical Study Reports and Submission](https://r4csr.org/)
-- 📝 [A&R with R in regulated trial environment](https://www.pharmasug.org/proceedings/2021/AD/PharmaSUG-2021-AD-079.pdf)  
+- 📝 [A&R with R in regulated trial environment](https://www.pharmasug.org/proceedings/2021/AD/PharmaSUG-2021-AD-079.pdf)
 
 ### Data aquisition
 - 📦 [{redcapR} pull data from REDCap](https://ouhscbbmc.github.io/REDCapR/)
 
-### Project Management  
+### Project Management
 
-- 📝 [Late stage clinical trial project management](https://www.pharmasug.org/proceedings/2021/SI/PharmaSUG-2021-SI-083.pdf)  
-### Software development  
+- 📝 [Late stage clinical trial project management](https://www.pharmasug.org/proceedings/2021/SI/PharmaSUG-2021-SI-083.pdf)
+### Software development
 
 - 📝 [SDLC in regulated environments](https://www.lexjansen.com/phuse-us/2020/tt/TT12.pdf)
 - 📝 [Specification development of R functions for standardization](https://www.pharmasug.org/proceedings/2021/SI/PharmaSUG-2021-SI-074.pdf)
 - 📝 [Internal R package validation](https://www.pharmasug.org/proceedings/2021/SI/PharmaSUG-2021-SI-084.pdf)
-- 📝 [External package qualification](https://www.pharmasug.org/proceedings/2022/SI/PharmaSUG-2022-SI-057.pdf)  
+- 📝 [External package qualification](https://www.pharmasug.org/proceedings/2022/SI/PharmaSUG-2022-SI-057.pdf)
 
 ### Format, Render, and Export
 - 📦 [{xportr} create CDISC compliant xpt files](https://atorus-research.github.io/xportr/)
-- 📦 [{r2rtf} production-ready tables and figures in RTF format](https://merck.github.io/r2rtf/index.html)  
+- 📦 [{r2rtf} production-ready tables and figures in RTF format](https://merck.github.io/r2rtf/index.html)
+- 📦 [cdisc-xpt-lint](https://github.com/alcovra/cdisc-xpt-lint) - Open-source (MIT) CLI (`npx cdisc-xpt-lint`), VS Code / Posit Positron extension, and [zero-upload browser viewer](https://www.alcovra.com/tools/dataset-inspector) for binary SAS V5 `.xpt` decoding (IBM S/360 floats) and FDA 8/40/200-byte limits across `.xpt` and CDISC Dataset-JSON.
 
 ## Community
 
@@ -94,8 +95,8 @@ Improving the quality, accuracy, and reproducibility of clinical study reporting
 ## Follow
 
 <!-- list people worth following on social sites (Twitter, LinkedIn, GitHub, YouTube etc.) -->
-- 📝 [atorus blog](https://www.atorusresearch.com/atorus-blog/)  
-- 📖 [ClinicalTrials CRAN Task View](https://github.com/cran-task-views/ClinicalTrials)  
+- 📝 [atorus blog](https://www.atorusresearch.com/atorus-blog/)
+- 📖 [ClinicalTrials CRAN Task View](https://github.com/cran-task-views/ClinicalTrials)
 
 Who else should we be following!?
 
